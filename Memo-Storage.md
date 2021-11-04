@@ -1,0 +1,38 @@
+Memo Storage
+===
+
+Intro
+---
+
+- localStorage API를 이용하여 브라우저 로컬에서 메모들의 데이터를 가져오고, 저장하는 기능을 묶어놓음.
+
+uid.js
+---
+
+- 각 메모의 unique id를 주기 위한 함수 정의
+- `getNextMemoUid`만 사용하면 됨.
+  * 메모를 생성할 때 `getNextMemoUid()`를 id attribute에 주면 됨.
+- TODO: uuid 관련 라이브러리 사용하도록 리팩토링
+
+
+memo-parse.js
+---
+
+`makeMemoObj`
+
+- uid, title, content를 받아 정해진 형태의 Object를 생성.
+- 자바스크립트엔 타입이 없으니, 메모 Object를 생성할 때에는 무조건 이 함수를 받아 사용하자.
+
+
+memo-localstorage.js
+---
+
+`loadMemoList`
+
+- 로컬스토리지에서 메모 오브젝트들의 리스트를 받아옴.
+- List 컴포넌트에서 사용하는 것처럼 List에 대해서 functional하게 사용하면 좋을 것 같다.
+  * [JS Array map 참고](https://yuddomack.tistory.com/entry/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-Array-map)
+
+`storeMemo`
+
+- title과 content를 받아서 메모 오브젝트를 만들고 그걸 로컬스토리지에 추가로 저장해줌.
