@@ -1,0 +1,26 @@
+Welcome to the mini-memo wiki!
+====
+
+Components
+---
+* App
+* Header
+* List
+* ListItem
+* PostIt
+* AddMemo
+
+
+Memo-storage
+---
+* uid
+* parsing and storing memo objects
+
+
+References
+---
+* [리액트 핵심 강좌](https://velopert.com/3613)
+* [Container-Presenter 패턴](https://velog.io/@dolarge/React-Container-Presenter-%ED%8C%A8%ED%84%B4)
+* [styled-components 소개](https://hellominchan.tistory.com/99)
+* [react-modal 소개](https://velog.io/@seungsang00/React-React-Modal)
+* [localStorage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
