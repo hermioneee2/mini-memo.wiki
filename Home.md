@@ -13,9 +13,7 @@ Components
 
 Memo-storage
 ---
-* uid
-* parsing and storing memo objects
-
+* [[설명 페이지|Memo-Storage]]
 
 References
 ---
