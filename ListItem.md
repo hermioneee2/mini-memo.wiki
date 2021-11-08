@@ -22,3 +22,6 @@ props: `title`, `content`
 
 - `<div>`로 목록형 아이템을 실제로 표현.
 - TODO: Container와 마찬가지로 앞으로 확장될 메모 오브젝트를 표현하기 위해 리팩토링 필요.
+
+- `const style` : 목록형 아이템 하나의 size, margin 등을 정의함.
+  * css를 다른 파일에 한번에 모아서 표현할 수 있으면 좋을 것 같다.
