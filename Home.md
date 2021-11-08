@@ -6,10 +6,10 @@ Components
 * App
 * Header
 * List
-* ListItem
+* [[ListItem]]
 * PostIt
 * AddMemo
-* [[Editor|Editor]]
+* [[Editor]]
 
 
 Memo-storage
