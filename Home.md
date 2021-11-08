@@ -9,6 +9,7 @@ Components
 * ListItem
 * PostIt
 * AddMemo
+* [[Editor|Editor]]
 
 
 Memo-storage
