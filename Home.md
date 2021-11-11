@@ -5,7 +5,7 @@ Components
 ---
 * App
 * Header
-* List
+* [[List]]
 * [[ListItem]]
 * PostIt
 * AddMemo
