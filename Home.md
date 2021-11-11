@@ -3,12 +3,13 @@ Welcome to the mini-memo wiki!
 
 Components
 ---
-* App
-* Header
+* [[App]]
+* [[Header]]
 * [[List]]
 * [[ListItem]]
-* PostIt
-* AddMemo
+* [[PostIt]]
+* [[PostItItem]]
+* [[AddMemo]]
 * [[Editor]]
 
 
