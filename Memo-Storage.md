@@ -39,6 +39,12 @@ memo-localstorage.js
 
 `existingMemo`
 
+- id를 입력받아 현재 localstorage에 그 id를 가진 메모가 존재하는 지 확인해줌. 존재하면 true, 없으면 false를 리턴.
+
 `deleteMemo`
 
+- id를 입력받아 현재 localstorage에 그 id를 가진 메모가 존재하면 localstorage에서 삭제해줌.
+
 `modifyMemo`
+
+- title과 content만 가진 memo Object와 id를 입력받음. localstorage에서 같은 id를 가진 memoObject를 찾아 title, content를 수정해줌.
