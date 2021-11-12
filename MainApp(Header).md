@@ -18,3 +18,4 @@ display의 경우 LIST와 POSTIT 두가지 종류가 있음. handleDispIconClick
 * 2021-11-10: 원래 delete 버튼이 list에 있었는데 휴지통 아이콘 누르면 드롭다운으로 나오게 header에 속하도록 변경. 이는 디자인 적인 이유도 있지만 추후 postit 추가 구현시 delete버튼을 통일하기 위함도 있음.
 * 2021-11-11: 함수들이 추가되고 모든 main components들이 이 파일에 추가되면서 코드가 복잡해짐. 따라서 style들은 최대한 const로 저장하거나 styled-components를 활용하여 하단에 배치.
 * 2021-11-11: 원래는 checkedItemHandler가 ListItems에 있어서 delItems를 다 아래로 넘겨줘야 했는데, delItems는 header에서 모두 관리하고 handler만 넘겨줌으로써 listItems에서 check된 item에 따라 delItems리스트를 바꾸게 함. 이로써 delete후에 전체 페이지 리로딩없이 delete가 반영이 되도록 함.
+* 2021-11-11:
