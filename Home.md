@@ -4,7 +4,7 @@ Welcome to the mini-memo wiki!
 Components
 ---
 * [[App]]
-* [[Header]]
+* [[MainApp(Header)]]
 * [[List]]
 * [[ListItem]]
 * [[PostIt]]
