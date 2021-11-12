@@ -36,3 +36,9 @@ memo-localstorage.js
 `storeMemo`
 
 - title과 content를 받아서 메모 오브젝트를 만들고 그걸 로컬스토리지에 추가로 저장해줌.
+
+`existingMemo`
+
+`deleteMemo`
+
+`modifyMemo`
