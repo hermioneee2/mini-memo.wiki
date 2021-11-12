@@ -16,3 +16,5 @@ ListPresenter
 이 과정에서 ListItem에 props로 memo의 title, content, id 그리고 showCheckbox, checkedItemHandler, setTrue, setId를 건네준다.
 
 
+2021-11-12: Memo edit 기능을 추가하기 위해 ListItem component에 props로 setId, setTrue를 추가로 전달함. 
+
