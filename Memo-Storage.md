@@ -48,3 +48,19 @@ memo-localstorage.js
 `modifyMemo`
 
 - title과 content만 가진 memo Object와 id를 입력받음. localstorage에서 같은 id를 가진 memoObject를 찾아 title, content를 수정해줌.
+
+`nameAscedingSort`
+
+- 현재 localstorage에 존재하는 memolist를 load해서 name ascending order로 정렬해서 리턴함.
+
+`nameDescedingSort`
+
+- 현재 localstorage에 존재하는 memolist를 load해서 name descending order로 정렬해서 리턴함.
+
+`timeAscedingSort`
+
+- 현재 localstorage에 존재하는 memolist를 load해서 time ascending order로 정렬해서 리턴함.
+
+`timeDescedingSort`
+
+- 현재 localstorage에 존재하는 memolist를 load해서 time descending order로 정렬해서 리턴함.
