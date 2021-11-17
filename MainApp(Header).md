@@ -12,6 +12,9 @@ delete 휴지통 아이콘을 눌렀을때는 showCheckbox flag로 휴지통 드
 ## Display related
 display의 경우 LIST와 POSTIT 두가지 종류가 있음. handleDispIconClick 함수로 display 변수를 바꿔주고, display변수에 따라 icon을 다르게 보여줘서 토글을 구현. 또 display 변수에 따라 <List/>와 <PostIt/>을 선택해서 보여줌.
 
+## 폴더 생성 기능
+* 새로운 폴더를 생성하기 위한 아이콘을 추가했습니다. 삭제 기능과 비슷한 방식으로 아이콘을 클릭할 시 `Input` 컴포넌트를 가진 드롭다운이 표시되고, `Input`에 입력한 텍스트를 이름으로 가지는 폴더를 현재 디렉토리에 생성합니다.
+
 # Edit History
 * 2021-11-03: Header was originally designed to only include header with icons and "MiniMemo" title.
 * 2021-11-08: delete 구현하면서 header에서 누르는 아이콘에서 list로 onClick event를 전달해주기 위해 header 파일에 다른 component들을 추가하는 방식으로 변경. 기존에는 header와 다른 components들이 형제관계에 있어 전달이 어려웠으나, 변경 후 관리가 쉬워짐.
