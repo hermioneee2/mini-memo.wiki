@@ -1,9 +1,6 @@
 # Introduction
 Header.js is under MainApp folder, and this is the main file of our program that includes all important components.
 
-# Development Log
-
-[ ] PR: 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
 
 
 -------
