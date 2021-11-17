@@ -1,6 +1,11 @@
 Memo Storage
 ===
 
+📆 TODO
+----
+
+- [ ] 파일시스템 구조를 사용하는 방식으로 `memo-localstorage` 구현함. main에 merge 후 wiki 업데이트 필요.
+
 Intro
 ---
 
