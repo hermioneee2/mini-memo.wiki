@@ -18,7 +18,8 @@ EditorPresenter
 - react hook의 useState를 사용해 memoObj를 생성했으며, 이 안에는 사용자가 입력한 memo의 title과 content 정보가 들어있다.
   * `setMemoObjTitle`: 사용자가 입력한 memo의 title을 받아와서 memoObj안에 저장함
   * `setMemoObjContent`: 사용자가 입력한 memo의 content를 받아와서 memoObj안에 저장함
-  * `onSave`: 사용자가 Editor에서 메모의 제목과 내용을 입력한 후 save 버튼을 누르면 메모를 저장한다. 이 때, 만약 memo가 이미 존재하던 것이면 수정하고, 새롭게 추가되는 것이면 localstorage에 저장해준다.
+  * `setMemoObjCreatedAt`: 사용자가 memo를 마지막으로 수정한 시간을 받아와서 memoObj안에 저장함
+  * `onSave`: 사용자가 Editor에서 메모의 제목과 내용을 입력한 후 save 버튼을 누르면 메모를 저장한다. 이 때, 만약 memo가 이미 존재하던 것이면 수정하고, 새롭게 추가되는 것이면 localstorage에 저장해준다. 
 
 Quill
 -----
