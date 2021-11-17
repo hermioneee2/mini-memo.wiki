@@ -26,7 +26,7 @@ props: `title`, `content`, `uid`, `time`, `showCheckbox`, `checkedItemHandler`, 
 ListItemPresenter
 -----
 
-props: `title`, `content`, `time`, `showCheckbox`, `bchecked`, `setTrue`, `setId`
+props: `title`, `content`, `time`, `showCheckbox`, `bchecked`, `setTrue`
 
 - `<div>`로 목록형 아이템을 실제로 표현.
 - TODO: Container와 마찬가지로 앞으로 확장될 메모 오브젝트를 표현하기 위해 리팩토링 필요.
@@ -35,4 +35,4 @@ props: `title`, `content`, `time`, `showCheckbox`, `bchecked`, `setTrue`, `setId
 
 - 메모의 title, content, 마지막으로 수정된 시간을 리턴해서 화면에 display하는 역할을 함.
 - 사용자가 delete 버튼을 눌러서 showCheckbox state가 true가 되면 화면에 checkbox를 띄운다.
-- 사용자가 메모를 click하면 editor를 띄운다.
+- 사용자가 메모를 click하면 editor를 띄워서 수정할 수 있도록 함.
