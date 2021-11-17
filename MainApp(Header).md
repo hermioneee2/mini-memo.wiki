@@ -1,6 +1,13 @@
 # Introduction
 Header.js is under MainApp folder, and this is the main file of our program that includes all important components.
 
+# Development Log
+
+[ ] PR: 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
+
+
+-------
+
 ## Editor related
 setShowEditorTrue와 setShowEditorFalse로 showEditor flag를 변경. AddMemo 버튼이 눌릴 때 전자를 사용하고 에디터의 모달을 닫을때 후자를 사용.
 
