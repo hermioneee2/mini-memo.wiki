@@ -3,7 +3,7 @@ Welcome to the mini-memo wiki!
 
 # Development Log
 
-[ ] PR: 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
+* [ ] PR: 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
 
 --------------------
 
