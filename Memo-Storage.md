@@ -48,6 +48,7 @@ memo-localstorage.js
 `modifyMemo`
 
 - title과 content만 가진 memo Object와 id를 입력받음. localstorage에서 같은 id를 가진 memoObject를 찾아 title, content를 수정해줌.
+- 2021-11-17: title, content 뿐만 아니라 마지막으로 수정된 시간도 memo Object에 포함되어서 입력받는다. 따라서 localstorage에서 같은 id를 가진 memoObject를 찾아 title, content, createdAt를 수정하여 메모가 마지막으로 수정된 시간도 업데이트 해준다.
 
 `nameAscedingSort`
 
