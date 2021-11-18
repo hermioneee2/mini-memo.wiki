@@ -29,7 +29,7 @@ Components
 * [[Editor]]
 
 
-Memo-storage
+메모 데이터 관리
 ---
 
 ### TODO
@@ -37,7 +37,7 @@ Memo-storage
 
 ### _메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용_
 
-* [[설명 페이지|Memo-Storage]]
+* [[메모 저장 및 관리 - 개요|Memo-Storage]]
 * [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
 * [[Pointer-like abstraction of files (fs-pointer.js)|fs-pointer]]
 * [[High-level API for storing memo in localStorage (memo-localstorage.js)|memo-localstorage]]
