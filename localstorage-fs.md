@@ -1,14 +1,15 @@
 localStorage API를 활용한 Mock file system
 ====
 
-# **!! Caution !!**
+### _**!! Caution !!**_
 
-`localstorage-fs.js`에 있는 함수들은 inode index에 직접 작동하기 때문에 consistency check를 해주지 않으면 문제가 발생할 수 있음.
-
-되도록이면 `memo-localstorage.js`의 wrapper를 사용하거나, `fs-pointer.js`의 `fsPointer`로 파일시스템에 접근할 것.
+* `localstorage-fs.js`에 있는 함수들은 inode index에 직접 작동하기 때문에 consistency check를 해주지 않으면 문제가 발생할 수 있음.
+* 되도록이면 `memo-localstorage.js`의 wrapper를 사용하거나, `fs-pointer.js`의 `fsPointer`로 파일시스템에 접근할 것.
 
 File system concept
 ----
+
+
 
 * File system = 실제 데이터를 저장하는 **파일**과, 파일들을 계층적으로 저장할 수 있는 **디렉토리**를 관리하는 시스템
 * 각 파일/디렉토리는 하나의 inode로 표현이 된다.
