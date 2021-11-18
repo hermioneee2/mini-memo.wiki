@@ -10,7 +10,14 @@ Welcome to the mini-memo wiki!
 Components
 ----
 
-메모 앱을 주로 구성하는 React Component 각각에 대한 설명.
+### TODO
+* [ ] 폴더 구조 PR merge 이후 업데이트 필요한 문서
+  - [ ] MainApp
+  - [ ] Editor
+  - [ ] List
+  - [ ] ListDirItem
+
+### _메모 앱을 주로 구성하는 React Component 각각에 대한 설명_
 
 * [[App]]
 * [[MainApp(Header)]]
@@ -24,10 +31,11 @@ Components
 
 Memo-storage
 ---
-TODO
+
+### TODO
 * [ ] Update: 폴더 구조 PR merge를 대비한 설명 보충
 
-메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용.
+_메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용_
 
 * [[설명 페이지|Memo-Storage]]
 * [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
