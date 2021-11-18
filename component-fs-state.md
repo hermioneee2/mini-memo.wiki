@@ -64,3 +64,19 @@ Implementation
   - `handleDirAddbuttonclick(name)`
     * add 버튼을 눌렀을 때 현재 디렉토리에 해당 이름의 폴더를 생성해주는 역할을 담당
     * `Button` 컴포넌트의 `onClick` 속성으로 지정
+
+
+### 2. `Editor` component
+
+* `cwd`와 `forceCwdUpdate`를 props로 받음
+* 메모 생성/저장이 일어날 때 메모 데이터를 저장하는 함수에 `cwd`를 인자로 활용하고, 디스플레이 목록을 업데이트하기 위해 `forceCwdUpdate`를 호출.
+  - `atSave`, `atModify`의 구현 참조
+
+
+### 3. `List` component
+
+* `cwd`를 props로 받음
+  - `cwd` 상태 변수가 업데이트 되었을 때 디스플레이하는 메모 목록을 자동으로 업데이트 하기 위함
+
+* `onChangeDir`, `onParentDir`을 props로 받음
+  - 각 `ListDirItem`을 클릭했을 때 해당하는 디렉토리로 이동 (즉 `cwd`를 변경)하기 위해 전달
