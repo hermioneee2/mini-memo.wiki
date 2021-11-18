@@ -8,7 +8,10 @@ Welcome to the mini-memo wiki!
 --------------------
 
 Components
----
+----
+
+메모 앱을 주로 구성하는 React Component 각각에 대한 설명.
+
 * [[App]]
 * [[MainApp(Header)]]
 * [[List]]
