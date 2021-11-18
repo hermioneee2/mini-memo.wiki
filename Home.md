@@ -23,7 +23,6 @@ Memo-storage
 ---
 TODO
 * [ ] Update: 폴더 구조 PR merge를 대비한 설명 보충
-
 * [[설명 페이지|Memo-Storage]]
 * [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
 * [[Pointer-like abstraction of files (fs-pointer.js)|fs-pointer]]
