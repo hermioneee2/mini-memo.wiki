@@ -9,7 +9,7 @@ localStorage API를 활용한 Mock file system
 File system concept
 ----
 
-[[https://github.com/hermioneee2/mini-memo/blob/main/resources/memo-localstorage.svg|fs-image]]
+[[https://github.com/hermioneee2/mini-memo/blob/main/resources/memo-localstorage.png|fs-image]]
 
 * File system = 실제 데이터를 저장하는 **파일**과, 파일들을 계층적으로 저장할 수 있는 **디렉토리**를 관리하는 시스템
 * 각 파일/디렉토리는 하나의 inode로 표현이 된다.
