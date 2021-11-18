@@ -22,7 +22,7 @@ Introduction
 ----------
 
 
-Making the Root pointer
+Constructing the Root pointer
 ----
 
 `get_root_pointer()`: 최상위 디렉토리에 해당하는 fsPointer를 리턴함.
