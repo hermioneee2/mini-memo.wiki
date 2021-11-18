@@ -22,7 +22,7 @@ File system concept
 * 자세한 것은 CS330 렉처노트 ([파일&디렉토리](https://oslab.kaist.ac.kr/wp-content/uploads/esos_files/courseware/undergraduate/OSTEP/39.File_and_Directories.pdf), [파일 시스템 구현](https://oslab.kaist.ac.kr/wp-content/uploads/esos_files/courseware/undergraduate/OSTEP/40.File_system_Implementation.pdf) 참조)(_권영진 교수님 감사합니다!!!!!!_)
 
 
-Implementing file system in localStorage
+Implementing file system with Node.js and localStorage API
 ----
 
 * localStorage는 (JSON 인코딩된) JS 오브젝트만을 저장할 수 있다.
