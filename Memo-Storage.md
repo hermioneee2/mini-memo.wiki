@@ -1,4 +1,4 @@
-Memo Storage
+메모 저장 및 관리
 ===
 
 📆 TODO
@@ -9,7 +9,27 @@ Memo Storage
 Intro
 ---
 
-- localStorage API를 이용하여 브라우저 로컬에서 메모들의 데이터를 가져오고, 저장하는 기능을 묶어놓음.
+* Problem: 메모앱은 사용자가 작성한 메모를 저장하고 관리해야 할 필요가 있음
+  - 앱/브라우저에서 나가거나 재접속해도 이전에 작성한 메모를 그대로 볼 수 있어야 함.
+  - 또한, 메모가 추가/수정되었을 때 저장된 메모의 상태에도 이것이 반영되어야 함.
+  - 추가적으로 폴더와 같은 계층적인 구조로 메모들을 정리할 수 있어야 함.
+
+* Solution: localStorage API를 활용
+  - localStorage는 브라우저가 종료되더라도 persistent하게 유지되는 데이터를 저장할 수 있음.
+  - 로컬스토리지를 가상의 파일시스템과 같이 활용하여, 디렉토리와 메모 파일을 생성/수정/접근할 수 있음.
+  
+* Implemetation: 
+  - localStorage에 디렉토리와 파일을 생성/수정/접근하는 기초적인 API를 구현 (`localstorage-fs.js`)
+  - 위 API를 안전하게 사용하기 위한 wrapper와 function들을 정의 (`fs-pointer.js`)
+  - 특정 디렉토리에서 메모들의 데이터를 가져와 앱 컴포넌트에서 사용하고, 작성/수정한 메모를 반영 (`memo-localstorage.js`)
+  - 앱의 각 컴포넌트에 적절한 API를 사용.
+
+_구현에 대한 자세한 설명은 각 위키 페이지 참조_
+* [[localStorage상의 Mock file system|localstorage-fs]]
+* [[파일 및 디렉토리 접근을 위한 safe wrapper|fs-pointer]]
+* [[localStorage를 활용한 메모 관리 api|memo-localstorage]]
+
+-------
 
 uid.js
 ---
