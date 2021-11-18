@@ -22,9 +22,9 @@ Components
 Memo-storage
 ---
 * [[설명 페이지|Memo-Storage]]
-* [[localstorage-fs]]
-* [[fs-pointer]]
-* [[memo-localstorage]]
+* [[Mock file system for Browser localstorage (`localstorage-fs.js`)|localstorage-fs]]
+* [[Pointer-based abstraction of files (`fs-pointer.js`)|fs-pointer]]
+* [[High-level API for storing memo in localStorage (`memo-localstorage.js`)|memo-localstorage]]
 
 References
 ---
