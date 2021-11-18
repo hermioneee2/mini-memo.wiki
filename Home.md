@@ -41,6 +41,7 @@ Components
 * [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
 * [[Pointer-like abstraction of files (fs-pointer.js)|fs-pointer]]
 * [[High-level API for storing memo in localStorage (memo-localstorage.js)|memo-localstorage]]
+* [[앱 컴포넌트에서 디렉토리와 메모 상태를 관리하는 방법|component-fs-state]]
 
 References
 ---
