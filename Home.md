@@ -35,7 +35,7 @@ Memo-storage
 ### TODO
 * [ ] Update: 폴더 구조 PR merge를 대비한 설명 보충
 
-_메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용_
+### _메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용_
 
 * [[설명 페이지|Memo-Storage]]
 * [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
