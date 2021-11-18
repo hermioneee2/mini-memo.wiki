@@ -3,10 +3,11 @@
 
 🔧 TODO
 ---
+* [ ] `forceCwdUpdate`를 Editor에 전달하지 않아도 되도록 리팩토링
 * [ ] React Context, React Redux 같은 상태 관리 프레임워크로 리팩토링 😭 
 
 
-개요
+Introduction
 ---
 
 * 메모 앱을 사용하면서 관리해야하는 **메모/디렉토리 관련 상태**
@@ -22,6 +23,7 @@
     * 최상위 컴포넌트인 `MainApp` 컴포넌트(사실 `HeaderPresenter`)에 `cwd`라는 상태변수를 놓는다.
     * `cwd`의 초기값은 최상위 디렉토리로, 폴더 이동시 해당하는 디렉토리로 변경
     * 디스플레이되는 메모 목록은 `cwd`에 의존
+
   - 메모 추가/수정/삭제, 폴더 추가/이동을 위한 함수는 현재 디렉토리를 인자로 받아 작동함
     * (메모&폴더추가)의 경우 `cwd`를 변경하진 않지만 `cwd`에 해당하는 로컬스토리지 내 디렉토리에 변화가 발생
     * 폴더 이동의 경우 `cwd`를 변경
@@ -38,3 +40,27 @@
 Implementation
 ------
 
+### 1. `MainApp` (== `HeaderPresenter`) component
+
+* `cwd` 상태 변수 및 `setCwd` hook 추가
+  - 메모 앱이 표시 중인 현재 디렉토리를 가리키는 fsPointer object [[fsPointer 설명 링크|fs-pointer]]
+  - `cwd` 해당 디렉토리에서 메모/디렉토리들을 읽거나 그 안을 modify해야할 경우, 그 작업을 담당하는 컴포넌트에서 직접 호출
+
+* `cwd` 상태 변수를 변화시키는 함수
+  - `onChangeDir(name)`: 현재 디렉토리에 속한 폴더 중 `name` 이름을 가진 폴더로 현재 디렉토리를 이동
+  - `onParentDir(name)`: 상위 디렉토리로 이동
+    * 참고: 사실 `name`인자가 필요 없는데, `onChangedir`과 맞춰주어 간단한 구현을 하는 trick을 사용
+  - 두 함수 모두 끝날 때 `setCwd`를 호출하여, 디스플레이 목록을 업데이트
+
+* 디렉토리 추가 관련 상태 변수 및 컴포넌트 추가
+  - 상단바 우측에 "폴더 추가 아이콘"을 추가
+    * 클릭 시 드롭다운이 보여서, text input을 받고 add 버튼을 눌러 폴더를 추가함
+    * `showDirInput`: 드롭다운의 보이기 여부를 저장하는 상태 변수
+    * `handleDirAddIconClick`: 아이콘을 클릭했을 때 `showDirInput` 상태변수를 true<->false 토글하여 보이기 여부를 바꾼다.
+
+  - `dirName`: `Input` 컴포넌트에 입력된 텍스트 값을 저장하는 상태 변수
+    * `handleDirNameChange(e)`: `Input` 컴포넌트의 `onChange` 속성으로 지정하여, 그 텍스트 값이 입력되었을 때 `dirName`에 반영해준다.
+
+  - `handleDirAddbuttonclick(name)`
+    * add 버튼을 눌렀을 때 현재 디렉토리에 해당 이름의 폴더를 생성해주는 역할을 담당
+    * `Button` 컴포넌트의 `onClick` 속성으로 지정
