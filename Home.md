@@ -3,7 +3,7 @@ Welcome to the mini-memo wiki!
 
 # Development Log
 
-* [O] PR: 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
+* 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
 
 --------------------
 
@@ -31,9 +31,6 @@ Components
 
 메모 데이터 관리
 ---
-
-### TODO
-* [O] Update: 폴더 구조 PR merge를 대비한 설명 보충
 
 ### _메모 데이터를 persistent하게 보관하기 위해 localStorage API를 활용_
 
