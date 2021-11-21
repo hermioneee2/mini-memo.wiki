@@ -1,0 +1,1 @@
+https://developers.naver.com/docs/utils/shortenurl/#node-js
