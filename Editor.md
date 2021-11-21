@@ -34,3 +34,6 @@ Quill
 *2021-11-12: Editor에 memo를 수정하고 저장하는 기능을 추가하기 위해 MainApp으로 부터 id를 props로 받아온다. 
 *2021-11-12: atModify function을 추가함. 이는 memo를 수정하는 함수로 memo id를 통해 memo를 localstorage로부터 식별한다.
 *2021-11-12: onSave function을 수정함. 기존 onSave function은 메모를 그저 저장하기만 하고, 수정하는 기능이 없었음. memo-localstorage.js에 존재하는 existingMemo 함수를 통해 memo가 현재 localstorage에 존재하는지 확인하고, 만약 존재하면 기존 메모를 수정했고, 존재하지 않는다면 새롭게 메모를 추가했음.
+
+참고자료:
+[클립보드에 텍스트 복사하기](https://velog.io/@hjy8697/%ED%81%B4%EB%A6%BD%EB%B3%B4%EB%93%9C%EC%97%90-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0)
