@@ -40,6 +40,13 @@ Components
 * [[Pointer-like abstraction of files (fs-pointer.js)|fs-pointer]]
 * [[High-level API for storing memo in localStorage (memo-localstorage.js)|memo-localstorage]]
 
+---
+
+### _NAVER OPEN API와 서버(백엔드)_
+
+* [[NAVER OPEN API]]
+* [[서버(백엔드)]]
+
 
 References
 ---
