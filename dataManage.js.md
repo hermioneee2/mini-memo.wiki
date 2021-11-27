@@ -2,7 +2,7 @@ Description
 ---
 * localstorage에 저장되어 있는 memo, directory를 관리하는 파일이다. 화면에 띄워야할 메모, 디렉토리의 상태를 관리한다. 
 
-observable: cwd, order, memoList, dirList, dataList
+observable: {cwd, order, memoList, dirList, dataList}
 ---
 
 * cwd: 파일 시스템 오브젝트임. memo-localstorage의 함수들을 통해 지속적으로 관리됨.
@@ -11,7 +11,7 @@ observable: cwd, order, memoList, dirList, dataList
 * dirList: 현재 존재하는 directory들의 List로 order에 맞게 정렬되도록 관리함.
 * dataList: memoList, dirList를 합쳐놓은 총 data들의 List임.
 
-action: reloadCwd, setCwd, setChangeDir, setParentDir, setOrder, setMemoList, setDirList, setDataList 
+action: {reloadCwd, setCwd, setChangeDir, setParentDir, setOrder, setMemoList, setDirList, setDataList}
 ---
 
 * relaodCwd: localstorage로부터 새로운 fs 오브젝트를 load함.
