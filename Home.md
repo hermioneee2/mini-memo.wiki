@@ -43,9 +43,9 @@ Components
 ---
 
 
-Mobx Stores 관리
+Mobx 상태 관리
 ---
-
+### _React Project 상태관리를 위해 Mobx를 활용_
 
 
 ---
