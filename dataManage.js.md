@@ -5,7 +5,7 @@ Description
 observable: cwd, order, memoList, dirList, dataList
 ---
 
-* cwd: 현재 
+* cwd: fsPointer 오브젝트이다. 
 * newEditor: 새롭게 메모를 추가하려고 할 때 편집기를 UI에 띄울지 말지를 결정하는 state.
 * id: 메모를 수정하거나 새롭게 추가할 때 메모의 id를 나타내는 state. 
 
