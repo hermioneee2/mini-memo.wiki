@@ -1,7 +1,7 @@
 controlEditor.js
 -----
 
-##observable: editor, newEditor, id
+observable: editor, newEditor, id
 
 - editor는 기존 메모를 수정하기 위한 편집기를 UI에 띄울지 말지를 결정하는 state.
 - newEditor는 새롭게 메모를 추가하려고 할 때 편집기를 UI에 띄울지 말지를 결정하는 state.
