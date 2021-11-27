@@ -48,6 +48,8 @@ Mobx 상태 관리
 ### _React Project 상태관리를 위해 Mobx를 활용_
 
 * [[Mobx를 활용한 상태관리 - 개요]]
+
+### _Mobx를 구성하는 Store들에 대한 설명_
 * [[controlEditor.js]]
 * [[dataManage.js]]
 
