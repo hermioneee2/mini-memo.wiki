@@ -1,3 +1,7 @@
+Description
+---
+* UI에 메모 편집기를 띄우는 것을 관리하는 파일이다. 화면에 편집기를 띄울지 말지, 또 편집되는 메모의 id가 무엇인지 등을 관리한다.
+
 observable: editor, newEditor, id
 ---
 
