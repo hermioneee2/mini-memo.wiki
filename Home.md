@@ -47,6 +47,9 @@ Mobx 상태 관리
 ---
 ### _React Project 상태관리를 위해 Mobx를 활용_
 
+* [[Mobx를 활용한 상태관리 - 개요]]
+* [[controlEditor.js]]
+* [[dataManage.js]]
 
 ---
 ### _NAVER OPEN API와 서버(백엔드)_
