@@ -11,6 +11,6 @@ observable: {longUrl, shortenedUrl}
 action: {setLongUrl, setShortenedUrl, requestShortenedUrl}
 ---
 
-* setLongUrl: longUrl을 설정할 수 있다
-* setShortenedUrl: shortenedUrl을 설정할 수 있다
-* requestShortenedUrl: `axios.get("http://localhost:3031/getURL"`로 네이버 API를 통해 URL을 요청한다
+* setLongUrl: longUrl을 설정할 수 있다.
+* setShortenedUrl: shortenedUrl을 설정할 수 있다.
+* requestShortenedUrl: `axios.get("http://localhost:3031/getURL"`로 네이버 API를 통해 URL을 요청한다. 성공한 경우 successMsg를 실행하고, 실패한 경우 failMsg를 실행한다.
