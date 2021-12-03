@@ -52,10 +52,12 @@ Mobx 상태 관리
 ### _Mobx를 구성하는 Store들에 대한 설명_
 * [[controlEditor.js]]
 * [[dataManage.js]]
-
+* [[urlStore.js]]
 ---
-### _NAVER OPEN API와 서버(백엔드)_
 
+
+NAVER OPEN API와 서버(백엔드)
+---
 * [[NAVER OPEN API]]
 * [[서버(백엔드)]]
 
