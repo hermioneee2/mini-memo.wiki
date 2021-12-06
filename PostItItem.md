@@ -24,7 +24,7 @@ PostItItemPresenter
 
 props: `storeEditor`, `storeData`, `title`, `content`, `showCheckbox`, `bchecked`, `checkHandler`
 
-- 메모의 title, content을 리턴해서 화면에 display하는 역할을 함.
+- 메모의 `title`, `content`을 리턴해서 화면에 display하는 역할을 함.
 - 사용자가 delete 버튼을 눌러서 `showCheckbox` state가 true가 되면 화면에 checkbox를 띄움.
 - 사용자가 메모를 click하면 editor를 띄워서 수정할 수 있도록 함.
 
