@@ -1,12 +1,8 @@
 메모 저장 및 관리
 ===
 
-📆 TODO
-----
 
-- [ ] 파일시스템 구조를 사용하는 방식으로 `memo-localstorage` 구현함. main에 merge 후 wiki 업데이트 필요.
-
-Intro
+Introduction
 ---
 
 * Problem: 메모앱은 사용자가 작성한 메모를 저장하고 관리해야 할 필요가 있음
