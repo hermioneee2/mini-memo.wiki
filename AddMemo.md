@@ -1,4 +1,4 @@
-AddMemo component
+Introduction
 =====
 - props: `storeEditor`, `storeData`
 
