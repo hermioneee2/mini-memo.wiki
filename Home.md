@@ -27,9 +27,10 @@ Components
 
 * [[메모 저장 및 관리 - 개요|Memo-Storage]]
 * [[앱 컴포넌트에서 디렉토리와 메모 상태를 관리하는 방법|component-fs-state]]
-* [[Mock file system for Browser localStorage (localstorage-fs.js)|localstorage-fs]]
-* [[Pointer-like abstraction of files (fs-pointer.js)|fs-pointer]]
 * [[High-level API for storing memo in localStorage (memo-localstorage.js)|memo-localstorage]]
+
+localStorage API를 활용하여 가상의 파일 시스템을 구축하는 코드의 경우 라이브러리화 하여 관리함.
+해당 라이브러리의 API 문서는 [링크](https://github.com/yusungsim/localstorage-fs/wiki)를 참조.
 
 ---
 
