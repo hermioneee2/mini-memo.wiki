@@ -29,7 +29,7 @@ Components
 * [[앱 컴포넌트에서 디렉토리와 메모 상태를 관리하는 방법|component-fs-state]]
 * [[High-level API for storing memo in localStorage (memo-localstorage.js)|memo-localstorage]]
 
-localStorage API를 활용하여 가상의 파일 시스템을 구축하는 코드의 경우 라이브러리화 하여 관리함.
+localStorage API를 활용하여 가상의 파일 시스템을 구축하는 코드의 경우 라이브러리화([라이브러리 NPM 패키지 링크](https://www.npmjs.com/package/@systemop/localstorage-fs))하여 관리함.
 
 해당 라이브러리의 API 문서는 [링크](https://github.com/yusungsim/localstorage-fs/wiki)를 참조.
 
