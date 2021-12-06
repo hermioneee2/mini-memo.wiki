@@ -1,4 +1,4 @@
-BreadCrumb component
+Introduction
 =====
 - List/Post-it layout 위 folder hierarchy와 현재 folder name을 나타내는 component
 - cwd(Current Working Directory)를 받아 hierarchy tree를 그려 render 해줌.
@@ -7,7 +7,7 @@ index
 -----
 - props: `cwd`
 
-- `mainApp`으로부터 cwd(Current Working Directory)를 받아 `BreadCrumbPresenter`에 전달해주는 역할을 함.
+- `mainApp`으로부터 cwd를 받아 `BreadCrumbPresenter`에 전달해주는 역할을 함.
 
 BreadCrumbPresenter
 -----
