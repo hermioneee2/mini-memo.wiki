@@ -17,7 +17,7 @@ Components
 * [[AddMemo]]
 * [[Editor]]
 * [[BreadCrumb]]
-
+* [[Theme]]
 
 
 메모 데이터 관리
