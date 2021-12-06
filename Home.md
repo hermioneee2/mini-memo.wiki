@@ -1,21 +1,10 @@
 Welcome to the mini-memo wiki!
 ====
 
-# Development Log
-
-* 폴더 구조 구현 반영 (merge 대기중) -> [[로그|log-directory-structure]]
-
 --------------------
 
 Components
 ----
-
-### TODO
-* [ ] 폴더 구조 PR merge 이후 업데이트 필요한 문서
-  - [ ] MainApp
-  - [ ] Editor
-  - [ ] List
-  - [ ] ListDirItem
 
 ### _메모 앱을 주로 구성하는 React Component 각각에 대한 설명_
 
