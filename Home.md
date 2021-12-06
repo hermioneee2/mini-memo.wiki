@@ -1,7 +1,6 @@
 Welcome to the mini-memo wiki!
 ====
 
---------------------
 
 Components
 ----
