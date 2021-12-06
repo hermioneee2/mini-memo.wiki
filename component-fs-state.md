@@ -1,11 +1,6 @@
 앱 컴포넌트에서 디렉토리와 메모 상태를 관리하는 방법
 ====
 
-🔧 TODO
----
-* [ ] `forceCwdUpdate`를 Editor에 전달하지 않아도 되도록 리팩토링
-* [ ] React Context, React Redux 같은 상태 관리 프레임워크로 리팩토링 😭 
-
 
 Introduction
 ---
