@@ -1,4 +1,4 @@
-PostIt Component
+Introduction
 =====
 
 - 메모 전반을 관리하는 component
