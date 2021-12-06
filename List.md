@@ -6,6 +6,7 @@ List Component
 
 ListIt
 -----
+- props: `storeData`, `showCheckbox`, `checkedItemHandler`
 
 - MainApp component로부터 storeData, showCheckbox, checkedItemHandler를 props로 받아서 list layout을 표시해줌.
 
