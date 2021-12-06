@@ -1,5 +1,5 @@
 # Introduction
-App.js file is the starting point of this program.
+App.js는 `MainApp`을 불러 프로그램을 시작하는 역할을 함. 
 
 # Edit History
 * 2021-11-03: It is designed to call components from the component folder, for examples Header, List, PostIt, etc.
