@@ -10,6 +10,17 @@ Introduction
 * 하단의 function들의 인자로 주어지는 fsPointer인 p는 대부분 디렉토리에 해당하는 fsPointer object임.
   - `MainApp`의 `cwd` 상태 인자를 주로 받아서 활용.
 
+
+Implementation
+-----
+
+* 브라우저 로컬 스토리지에 가상의 파일 시스템을 구축하는 [`localstorage-fs`](https://www.npmjs.com/package/@systemop/localstorage-fs) 라이브러리를 활용함.
+* [메모 = 파일, 메모 폴더 = 디렉토리]로 취급
+* 메모의 생성/수정/삭제 시 해당하는 파일을 찾아 생성/수정/삭제
+* 디렉토리의 생성/삭제 시 현재 폴더에서 해당하는 디렉토리르 찾아 생성/삭제
+
+
+
 Initialization
 ----
 
@@ -25,9 +36,6 @@ Accessing information
 `loadMemoListFromPointer(p)`: 주어진 디렉토리에 속한 메모들의 object들의 array를 리턴
   - 이 함수로 주어지는 array의 원소가 바로 memo object에 해당함
   - 예시: `loadMemoListFromPointer(cwd)[0].title`로 목록 첫 번째 메모의 title 접근
-
-`loadDirListFromPointer(p)`: 주어진 디렉토리 하위의 디렉토리들의 fsPointer array를 리턴
-  - 🔧 TODO: `loadDirList`와 같은 함수임. 하나만 남겨야함 (다른 파일에서 두 함수 모두 사용중)
 
 `addMemoFileToPointer(p, name, memodata)`: 주어진 디렉토리 하위에 메모 파일을 추가함.
   - `p`: fsPointer object
