@@ -7,11 +7,9 @@ List Component
 ListIt
 -----
 
-- MainApp component로부터 showCheckbox, checkedItemHandler, setTrue, setId, memoOrderedList를 props로 받아서 list layout을 표시해줌.
+- MainApp component로부터 storeData, showCheckbox, checkedItemHandler를 props로 받아서 list layout을 표시해줌.
 
-- UI에 display할 memo들의 datasource를 memoOrderedList 함수로부터 받아온다. memoOrderedList 함수는 사용자가 선택한 옵션에 맞춰서 memo를 정렬해서 리턴해주는 함수이다. 즉, 사용자가 이름순으로 정렬되는 옵션을 클릭하면 memoOrderedList에서 memo를 이름순으로 정렬하여 리턴해준다. 
-
-- ListPresenter는 memoOrderedList로부터 Sorted된 memo를 datasource로 받아와 <ListItem> component에 memo Object를 하나씩 보내준다. 이 과정에서 ListItem에 props로 memo의 title, content, id 그리고 showCheckbox, checkedItemHandler, setTrue, setId를 건네준다.
+- ListIt는 dataManage.dataList를 datasource로 받아와 type을 확인하고 파일과 폴더를 구분해 <ListItem>과 <ListDirItem> component에 보내줌. 이 과정에서 props로 memo의 title, content, id, time 그리고 showCheckbox, checkedItemHandler를 건네줌.
 
 
 2021-11-12: Memo edit 기능을 추가하기 위해 ListItem component에 props로 setId, setTrue를 추가로 전달함. 
