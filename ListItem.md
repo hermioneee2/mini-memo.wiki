@@ -1,4 +1,4 @@
-ListItem Component
+Introduction
 =====
 
 - 목록형 디스플레이에서 하나의 메모에 해당하는 컴포넌트
