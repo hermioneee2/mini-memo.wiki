@@ -1,26 +1,29 @@
 # Introduction
 
-MainApp 폴더 아래의 index.js 파일은 프로그램의 메인 파일로, 각각의 component들을 render하고 header에 위치한 기능들을 구현한다.
+`MainApp` 폴더 아래의 index.js 파일은 프로그램의 메인 파일로, 각각의 component들을 render하고 header에 위치한 기능들을 구현한다.
 
 -------
 
 
 ## 파일 및 폴더 삭제
-delItems라는 셋으로 클릭으로 지워야할 아이템 리스트를 저장하고, delMemo함수로 delItems에 있는 모든 아이템을 데이터에서 삭제함. 체크리스트에서 체크될 때 해당 메모를 delItems에 추가하기 위해 checkedItemHandler를 만들었으며, 이를 List와 PostIt handler로 넘겨줌. 인자를 id와 isChecked flag를 받아 check되었으면 item에 넣고 uncheck되면 item에서 삭제. 
+- `delItems`라는 셋으로 클릭으로 지워야할 아이템 리스트를 저장하고, `delMemo`함수로 `delItems`에 있는 모든 아이템을 데이터에서 삭제함. 체크리스트에서 체크될 때 해당 메모를 `delItems`에 추가하기 위해 `checkedItemHandler`를 만들었으며, 이를 `ListIt`와 `PostIt`에 handler로 넘겨줌. 인자를 `id`와 `isChecked` flag를 받아 check되었으면 item에 넣고 uncheck되면 item에서 삭제. 
 
-delete 휴지통 아이콘을 눌렀을때는 showCheckbox flag로 휴지통 드롭다운을 보여주고 checkbox들을 보여줌. 이 showCheckbox도 각각 리스트와 포스트잇에 넘겨줌으로써 checkbox의 show 여부를 결정.
+- 휴지통 아이콘을 눌렀을때는 `showCheckbox` flag로 휴지통 드롭다운을 보여주고 checkbox들을 보여줌. 이 `showCheckbox`도 각각 리스트와 포스트잇에 넘겨줌으로써 checkbox의 show 여부를 결정.
 
 ## Display 전환
-display의 경우 LIST와 POSTIT 두가지 종류가 있음. handleDispIconClick 함수로 display 변수를 바꿔주고, display변수에 따라 icon을 다르게 보여줘서 토글을 구현. 또 display 변수에 따라 <List/>와 <PostIt/>을 선택해서 보여줌.
+- display의 경우 `LIST`와 `POSTIT` 두가지 종류가 있음. 
+- `handleDispIconClick` 함수로 display 변수를 바꿔주고, display변수에 따라 icon을 다르게 보여줘서 토글을 구현. 또 display 변수에 따라 `<List/>`와 `<PostIt/>`을 선택해서 보여줌.
 
 ## 폴더 생성 기능
-폴더 생성 버튼을 누르면 showDirInput이 true로 바뀌어 input이 나타남. input에 폴더의 이름을 적고 add 버튼을 누르면 새로운 dirData를 생성하고 데이터 저장 library를 사용하여 localstorage에 저장함. 그 후 MobX(stores/dataManage.js)를 활용, 새로운 화면을 render함.
+- 폴더 생성 버튼을 누르면 `showDirInput`이 `true`로 바뀌어 input이 나타남. input에 폴더의 이름을 적고 add 버튼을 누르면 새로운 `dirData`를 생성하고 데이터 저장 library를 사용하여 localstorage에 저장함. 그 후 `dataManage` 를 활용, 새로운 화면을 render함.
 
 ## theme 변경 기능
-settings 버튼을 클릭 시 showSettings가 true로 바뀌어 dropdown이 나타남. light/dark theme을 클릭하면 stores.dataManage.js(MobX)의 값을 변경해서 새로운 CSS가 적용되게 함. StyledComponent의 theme provider를 사용하여 구현하였고, 전체 component위에 theme의 값을 props로 넘겨주어 한번에 모든 CSS를 적용하게 만듦.
+- settings 버튼을 클릭 시 `showSettings`가 true로 바뀌어 dropdown이 나타남. light/dark theme을 클릭하면 `stores.dataManage.js`(MobX)의 값을 변경해서 새로운 CSS가 적용되게 함. 
+- `StyledComponent`의 `theme provider`를 사용하여 구현하였고, 전체 component위에 theme의 값을 props로 넘겨주어 한번에 모든 CSS를 적용하게 만듦.
 
 ## OutsideAlerter
-폴더 생성버튼, 삭제 버튼, 세팅 버튼(theme change)을 클릭 후 해당 버튼 이외의 곳을 클릭했을 때 dropdown이 닫히게 하는 함수를 구현함. eventlistener(mousedown) 속 useEffect와 useRef를 통해 현재 클릭한 곳이 해당 기능과 관련된 곳 인지를 확인한 후 아니라면 dropdown들의 hook을 모두 false로 설정해서 dropdown을 닫히게 함.
+- 폴더 생성버튼, 삭제 버튼, 세팅 버튼(theme change)을 클릭 후 해당 버튼 이외의 곳을 클릭했을 때 dropdown이 닫히게 하는 함수를 구현함. 
+- `eventlistener(mousedown)` 속 `useEffect`와 `useRef`를 통해 현재 클릭한 곳이 해당 기능과 관련된 곳 인지를 확인한 후 아니라면 dropdown들의 hook을 모두 `false`로 설정해서 dropdown을 닫히게 함.
 
 
 
